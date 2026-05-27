@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">PetElf</string>
+    <string name="start">开始</string>
+    <string name="continue_game">继续游戏</string>
+    <string name="about">关于</string>
+    <string name="how_to_play">玩法介绍</string>
+    <string name="pet_tab">宠物</string>
+    <string name="inventory_tab">背包</string>
+    <string name="partners_tab">伙伴</string>
+    <string name="feed">喂食</string>
+    <string name="interact">互动</string>
+    <string name="journey">江湖</string>
+    <string name="home">主页</string>
+    <string name="open_floating_pet">开启桌面伙伴</string>
+    <string name="floating_permission_message">开启后，当前伙伴可以显示在手机桌面上。即使不开启，也可以在应用内继续养成。</string>
+    <string name="go_enable">去开启</string>
+    <string name="not_now">暂不开启</string>
+    <string name="default_status">正在等你</string>
+    <string name="no_pet">还没有伙伴</string>
+</resources>

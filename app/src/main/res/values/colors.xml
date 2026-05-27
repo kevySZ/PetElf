@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="grass_green">#7CBF88</color>
+    <color name="warm_apricot">#F4B978</color>
+    <color name="lake_blue">#7BBFD0</color>
+    <color name="morning_white">#F7F4EC</color>
+    <color name="leaf_light_green">#EAF3E4</color>
+    <color name="text_primary">#27302B</color>
+    <color name="text_secondary">#66706A</color>
+    <color name="text_weak">#9AA19B</color>
+    <color name="warning_orange">#D98A3B</color>
+    <color name="danger_red">#C95B5B</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
